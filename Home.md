@@ -4,7 +4,7 @@ Welcome to the syngit-provider-gitlab wiki!
 
 When using helm, the `providers.gitlab.enabled="true"` option must be specified.
 
-For more fine-grained configuration, please follow the [Syngit installation guide - providers section](https://github.com/syngit-org/syngit/wiki/%F0%9F%92%BD-Installation#git-providers).
+For more fine-grained configuration, please follow the [Syngit installation guide - providers section](https://github.com/syngit-org/syngit/wiki/💾-Installation#git-providers).
 
 ## Usage details 📖
 
