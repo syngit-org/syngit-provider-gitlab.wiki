@@ -46,12 +46,13 @@ metadata:
 spec:
   ...
 status:
+  ...
   conditions:
-    - type: Authenticated
-      status: True
-      reason: AuthenticationSucceded
+    - lastTransitionTime: 2024-12-24T12:49:08Z
       message: Authentication was successful with the user damsien
-      lastTransitionTime: 2024-12-24T12:49:08Z
+      reason: AuthenticationSucceded
+      status: True
+      type: Authenticated
 ```
 
 ## Roadmap 📜
