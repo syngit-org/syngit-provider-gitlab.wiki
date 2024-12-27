@@ -55,6 +55,10 @@ status:
       type: Authenticated
 ```
 
+## Contribute 🤝
+
+Every contributions is opened. The [Pull Request Checklist](https://github.com/syngit-org/syngit/wiki/%F0%9F%A4%9D-Contribute#Pull-Request-Checklist) is the same as the main Syngit project except for the tests and target branch part. Since we have not implemented tests for this repo yet, every contribution needs to target the `dev` branch and a manual test will be performed by a maintainer.
+
 ## Roadmap 📜
 
 - Use the `gitBaseDomainFQDN` url to test the connection using `gitlab.syngit.io/auth.test`
