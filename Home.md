@@ -66,7 +66,7 @@ First install Syngit
 helm install syngit syngit/syngit -n syngit --create-namespace
 ```
 
-Then run the Github provider controller locally
+Then run the Gitlab provider controller locally
 ```
 make run
 ```
