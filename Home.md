@@ -71,7 +71,12 @@ Then run the Gitlab provider controller locally
 make run
 ```
 
-### Test
+You can install cert-manager and syngit before running the provider.
+```
+make run-syngit
+```
+
+### Test & pre-commit-check
 
 Since we have not implemented tests for this repo yet, every contribution needs to target the `dev` branch and a manual test will be performed by a maintainer.
 
