@@ -61,12 +61,7 @@ Every contributions is opened. The [Pull Request Checklist](https://github.com/s
 
 ### Step to contribute
 
-First install Syngit
-```bash
-helm install syngit syngit/syngit -n syngit --create-namespace
-```
-
-Then run the Gitlab provider controller locally
+Run the Gitlab provider controller locally
 ```
 make run
 ```
