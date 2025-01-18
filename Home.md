@@ -23,7 +23,7 @@ Add the `gitlab.syngit.io/auth.test: "true"` annotation to the `RemoteUser` obje
 
 The `gitlab.syngit.io/auth.ca-bundle-secret-ref-name`'s value must reference a `Secret` (of type [`kubernetes.io/tls`](https://kubernetes.io/docs/concepts/configuration/secret/#tls-secrets)) in the same namespace. The CA bundle must be in the value of the `tls.crt` key.
 
-If the skip tls verification is set to `false` (or not set) and the CA bundle secret ref is not set as well, then the CA bundle located in the namespace where syngit is installed will be used. The Secret in the syngit namespace must be named in the same form as `my-custom-server-fqdn.com-ca-cert`.
+If the skip tls verification is set to `false` (or not set) and the CA bundle secret ref is not set as well, then the CA bundle located in the namespace where syngit is installed will be used. The Secret in the syngit namespace must be named in the same form as `my-custom-server-fqdn-ca-cert` (eg. `gitlab.com-ca-cert`).
 
 ```yaml
 apiVersion: syngit.io/v1beta2
