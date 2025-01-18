@@ -19,7 +19,11 @@ This feature allows you to check if the `RemoteUser` object has been correctly c
 
 - **Usage**
 
-Add the `gitlab.syngit.io/auth.test: "true"` annotation to the `RemoteUser` object. You can specify `gitlab.syngit.io/auth.insecure-skip-tls-verify: "true"` to skip the server certificate verification. The `gitlab.syngit.io/auth.ca-bundle-secret-ref-name`'s value must reference a `Secret` (of type [`kubernetes.io/tls`](https://kubernetes.io/docs/concepts/configuration/secret/#tls-secrets)) in the same namespace. The CA bundle must be in the value of the `tls.crt` key. If no ca bundle ref is specified, the default ca bundle located in the namespace where syngit is installed will be used (eg. `gitlab.com-ca-cert` Secret in the `syngit` namespace).
+Add the `gitlab.syngit.io/auth.test: "true"` annotation to the `RemoteUser` object. You can specify `gitlab.syngit.io/auth.insecure-skip-tls-verify: "true"` to skip the server certificate verification.
+
+The `gitlab.syngit.io/auth.ca-bundle-secret-ref-name`'s value must reference a `Secret` (of type [`kubernetes.io/tls`](https://kubernetes.io/docs/concepts/configuration/secret/#tls-secrets)) in the same namespace. The CA bundle must be in the value of the `tls.crt` key.
+
+If the skip tls verification is set to false (or not set) and the CA bundle secret ref is not set as well, then the CA bundle located in the namespace where syngit is installed will be used. The Secret in the syngit namespace must be named my-custom-server-fqd.com-ca-cert.
 
 ```yaml
 apiVersion: syngit.io/v1beta2
