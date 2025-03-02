@@ -26,7 +26,7 @@ The `gitlab.syngit.io/auth.ca-bundle-secret-ref-name`'s value must reference a `
 If the skip tls verification is set to `false` (or not set) and the CA bundle secret ref is not set as well, then the CA bundle located in the namespace where syngit is installed will be used. The Secret in the syngit namespace must be named in the same form as `my-custom-server-fqdn-ca-cert` (eg. `gitlab.com-ca-cert`).
 
 ```yaml
-apiVersion: syngit.io/v1beta2
+apiVersion: syngit.io/v1beta3
 kind: RemoteUser
 metadata:
   annotations:
@@ -41,7 +41,7 @@ metadata:
 It will add information in the `status` of the `RemoteUser`. In the `status.conditions` list, a specific condition will be set describing the state of the authentication test and a detail message (can be useful in case of connection error).
 
 ```yaml
-apiVersion: syngit.io/v1beta2
+apiVersion: syngit.io/v1beta3
 kind: RemoteUser
 status:
   ...
